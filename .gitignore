@@ -1,0 +1,29 @@
+# Python
+
+**pycache**/
+*.pyc
+
+# Virtual environment
+
+venv/
+.venv/
+
+# Environment variables
+
+.env
+
+# Sessions / auth
+
+session/
+
+# Logs
+
+logs/
+
+# Output files
+
+data/output.xlsx
+
+# macOS
+
+.DS_Store
